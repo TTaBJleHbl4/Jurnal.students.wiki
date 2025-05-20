@@ -36,8 +36,11 @@ _Просмотр списка студентов_: Учителя могут в
 ***
 
 6. **Ссылки**
+
 I)[Документация по Windows Form](https://learn.microsoft.com/ru-ru/dotnet/desktop/winforms/?view=netdesktop-8.0)
+
 II) [Рекомендации по проектированию пользовательских элементов управления](https://learn.microsoft.com/ru-ru/dotnet/desktop/winforms/controls-design/usercontrol-guidelines?view=netdesktop-9.0)
+
 III) [Практик для эффективного управления данными](https://www.geeksforgeeks.org/best-practices-for-data-management/)
 
 ***
