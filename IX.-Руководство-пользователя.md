@@ -2,7 +2,11 @@
 ![image](https://github.com/user-attachments/assets/0f046286-b510-4241-b044-68849acdfd18)
 
 Далее при выборе входе в роли Ученика открывается Дневник, в котором ученик может только просматривать свои оценки.
+
+
 ![image](https://github.com/user-attachments/assets/ef6077f3-0ece-448a-9049-051ffcffd40a)
 
 Если при авторизации в роли Учителя будет таблица, в которой он может ставить оценки, изменять ФИО, предмет и класс.
+
+
 ![image](https://github.com/user-attachments/assets/ef94a399-16a4-4919-a778-2708106553dd)
